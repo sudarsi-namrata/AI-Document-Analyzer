@@ -50,4 +50,16 @@ Infrastructure
 
 ---
 
-## Project Structure
+## Future Improvements
+
+- LLM integration for advanced document understanding
+- Vector database for document search
+- Cloud deployment
+- Web dashboard
+
+---
+
+## Author
+
+Namrata Sudarsi  
+Software Engineer | Distributed Systems | Backend Engineering
